@@ -30,7 +30,7 @@
                 "address": "241新北市三重區培德里中正北路165巷2號2樓",
                 "phone": "02-89814080",
                 "capacity": 29,
-                "status": 15,
+                "status": 13,
                 "is_active": true
             },
             "geometry": {
@@ -250,7 +250,7 @@
                 "address": "220新北市板橋區長安里板新路101號1樓、107號2樓",
                 "phone": "89518905",
                 "capacity": 140,
-                "status": 64,
+                "status": 65,
                 "is_active": true
             },
             "geometry": {
@@ -470,7 +470,7 @@
                 "address": "242新北市新莊區立廷里新北市新莊區幸福路801巷11號1樓",
                 "phone": "02-29906700",
                 "capacity": 22,
-                "status": 20,
+                "status": 19,
                 "is_active": true
             },
             "geometry": {
@@ -890,7 +890,7 @@
                 "address": "320桃園市中壢區中興里榮安13街274之2號1樓及274-3號1樓",
                 "phone": "03-4351184",
                 "capacity": 43,
-                "status": 40,
+                "status": 39,
                 "is_active": true
             },
             "geometry": {
@@ -910,7 +910,7 @@
                 "address": "333桃園市龜山區長庚里長庚醫護新村77號1樓",
                 "phone": "03-3289281",
                 "capacity": 80,
-                "status": 80,
+                "status": 79,
                 "is_active": true
             },
             "geometry": {
@@ -1810,7 +1810,7 @@
                 "address": "510彰化縣員林市仁美里和平東街34號1-2樓",
                 "phone": "04-8351914",
                 "capacity": 20,
-                "status": 20,
+                "status": 19,
                 "is_active": true
             },
             "geometry": {
@@ -1890,7 +1890,7 @@
                 "address": "514彰化縣溪湖鎮東寮里培英路76號1-2樓",
                 "phone": "04-8612906",
                 "capacity": 46,
-                "status": 30,
+                "status": 29,
                 "is_active": true
             },
             "geometry": {
@@ -2110,7 +2110,7 @@
                 "address": "545南投縣埔里鎮大城里水裡巷29號",
                 "phone": "0492911808",
                 "capacity": 50,
-                "status": 48,
+                "status": 49,
                 "is_active": true
             },
             "geometry": {
@@ -2270,7 +2270,7 @@
                 "address": "741臺南市善化區文昌里永福路39號",
                 "phone": "06-5810729",
                 "capacity": 56,
-                "status": 44,
+                "status": 46,
                 "is_active": true
             },
             "geometry": {
@@ -2750,7 +2750,7 @@
                 "address": "200基隆市仁愛區崇文里南榮路22號3樓之三",
                 "phone": "0224271608",
                 "capacity": 28,
-                "status": 27,
+                "status": 28,
                 "is_active": true
             },
             "geometry": {
@@ -3270,7 +3270,7 @@
                 "address": "406臺中市北屯區平心里瀋陽路三段173號1.2樓",
                 "phone": "04-22490199",
                 "capacity": 19,
-                "status": 1,
+                "status": 0,
                 "is_active": true
             },
             "geometry": {
@@ -3890,7 +3890,7 @@
                 "address": "600嘉義市東區後湖里保義路20號",
                 "phone": "05-2773603",
                 "capacity": 50,
-                "status": 32,
+                "status": 31,
                 "is_active": true
             },
             "geometry": {
@@ -4230,7 +4230,7 @@
                 "address": "100臺北市中正區南福里臺北市中正區南昌路1段145號2樓",
                 "phone": "02-33933104",
                 "capacity": 32,
-                "status": 24,
+                "status": 25,
                 "is_active": true
             },
             "geometry": {
@@ -4710,7 +4710,7 @@
                 "address": "804高雄市鼓山區龍子里裕誠路2026號1~3樓",
                 "phone": "07-5543608",
                 "capacity": 45,
-                "status": 45,
+                "status": 44,
                 "is_active": true
             },
             "geometry": {
@@ -4750,7 +4750,7 @@
                 "address": "813高雄市左營區菜公里高雄市左營區曾子路1號2樓",
                 "phone": "07-3418353",
                 "capacity": 48,
-                "status": 41,
+                "status": 42,
                 "is_active": true
             },
             "geometry": {
@@ -5130,7 +5130,7 @@
                 "address": "406臺中市北屯區仁和里梅川東路五段288號1-3樓",
                 "phone": "04-22467627",
                 "capacity": 40,
-                "status": 38,
+                "status": 39,
                 "is_active": true
             },
             "geometry": {
@@ -5370,7 +5370,7 @@
                 "address": "338桃園市蘆竹區羊稠里中山路18之1號2-3樓",
                 "phone": "03-2222825",
                 "capacity": 75,
-                "status": 41,
+                "status": 42,
                 "is_active": true
             },
             "geometry": {
@@ -5450,7 +5450,7 @@
                 "address": "231新北市新店區中興里中興路1段197巷6號1樓、行政街45號1,2樓",
                 "phone": "02-29116755",
                 "capacity": 42,
-                "status": 38,
+                "status": 37,
                 "is_active": true
             },
             "geometry": {
@@ -5510,7 +5510,7 @@
                 "address": "234新北市永和區永興里國光路116巷17號1樓",
                 "phone": "02-29238352",
                 "capacity": 25,
-                "status": 24,
+                "status": 25,
                 "is_active": true
             },
             "geometry": {
@@ -6250,7 +6250,7 @@
                 "address": "235新北市中和區平河里中正路839巷1、3號(1、2樓)",
                 "phone": "02-22232493",
                 "capacity": 35,
-                "status": 34,
+                "status": 35,
                 "is_active": true
             },
             "geometry": {
@@ -6430,7 +6430,7 @@
                 "address": "514彰化縣溪湖鎮大竹里西環路88號2、3樓",
                 "phone": "04-8851088",
                 "capacity": 67,
-                "status": 51,
+                "status": 50,
                 "is_active": true
             },
             "geometry": {
@@ -6750,7 +6750,7 @@
                 "address": "302新竹縣竹北市中興里嘉豐五路一段1號2樓",
                 "phone": "03-6578593",
                 "capacity": 137,
-                "status": 52,
+                "status": 51,
                 "is_active": true
             },
             "geometry": {
@@ -7810,7 +7810,7 @@
                 "address": "111臺北市士林區義信里臺北市士林區基河路130號1樓",
                 "phone": "02-28836242",
                 "capacity": 48,
-                "status": 46,
+                "status": 47,
                 "is_active": true
             },
             "geometry": {
@@ -7890,7 +7890,7 @@
                 "address": "831高雄市大寮區會社里鳳林三路315之22號2樓",
                 "phone": "",
                 "capacity": 72,
-                "status": 71,
+                "status": 72,
                 "is_active": true
             },
             "geometry": {
@@ -8030,7 +8030,7 @@
                 "address": "235新北市中和區安平里中和路310號及310號2樓",
                 "phone": "02-86602345",
                 "capacity": 55,
-                "status": 24,
+                "status": 25,
                 "is_active": true
             },
             "geometry": {
@@ -8850,7 +8850,7 @@
                 "address": "320桃園市中壢區至善里後寮一路169號",
                 "phone": "03-4661816",
                 "capacity": 76,
-                "status": 30,
+                "status": 33,
                 "is_active": true
             },
             "geometry": {
@@ -9010,7 +9010,7 @@
                 "address": "241新北市三重區民生里大智街94之3號2樓",
                 "phone": "02-29888091",
                 "capacity": 19,
-                "status": 16,
+                "status": 18,
                 "is_active": true
             },
             "geometry": {
@@ -9110,7 +9110,7 @@
                 "address": "540南投縣南投市永豐里自立一路1號",
                 "phone": "049-2250257",
                 "capacity": 40,
-                "status": 39,
+                "status": 40,
                 "is_active": true
             },
             "geometry": {
@@ -9250,7 +9250,7 @@
                 "address": "112臺北市北投區吉利里吉利街158號1樓",
                 "phone": "02-28280818",
                 "capacity": 38,
-                "status": 37,
+                "status": 38,
                 "is_active": true
             },
             "geometry": {
@@ -9490,7 +9490,7 @@
                 "address": "427臺中市潭子區甘蔗里勝利十街26號1樓含地下一層",
                 "phone": "04-25317733",
                 "capacity": 45,
-                "status": 41,
+                "status": 42,
                 "is_active": true
             },
             "geometry": {
@@ -10450,7 +10450,7 @@
                 "address": "330桃園市桃園區大林里榮華街63巷17.19號1樓",
                 "phone": "03-2180215",
                 "capacity": 40,
-                "status": 36,
+                "status": 37,
                 "is_active": true
             },
             "geometry": {
@@ -10490,7 +10490,7 @@
                 "address": "300新竹市北區民富里少年街43-1號1-2樓及45號1-2樓",
                 "phone": "(03)5250405",
                 "capacity": 41,
-                "status": 40,
+                "status": 41,
                 "is_active": true
             },
             "geometry": {
@@ -10730,7 +10730,7 @@
                 "address": "403臺中市西區公正里大墩十街26號1-3樓",
                 "phone": "04-23228998",
                 "capacity": 40,
-                "status": 36,
+                "status": 37,
                 "is_active": true
             },
             "geometry": {
@@ -11690,7 +11690,7 @@
                 "address": "408臺中市南屯區文山里向上路五段126號1.2樓",
                 "phone": "04-23899148",
                 "capacity": 64,
-                "status": 50,
+                "status": 53,
                 "is_active": true
             },
             "geometry": {
@@ -11990,7 +11990,7 @@
                 "address": "406臺中市北屯區松強里松柏三街68號",
                 "phone": "04-25316877",
                 "capacity": 115,
-                "status": 112,
+                "status": 113,
                 "is_active": true
             },
             "geometry": {
@@ -12330,7 +12330,7 @@
                 "address": "421臺中市后里區墩南里公安路1段58號1、2、3樓",
                 "phone": "04-25579901",
                 "capacity": 56,
-                "status": 30,
+                "status": 29,
                 "is_active": true
             },
             "geometry": {
@@ -12390,7 +12390,7 @@
                 "address": "300新竹市東區綠水里東光路29號1-2樓",
                 "phone": "(03)5728439",
                 "capacity": 37,
-                "status": 24,
+                "status": 25,
                 "is_active": true
             },
             "geometry": {
@@ -12590,7 +12590,7 @@
                 "address": "104臺北市中山區中原里長春路116號1樓",
                 "phone": "(02)2511-4698",
                 "capacity": 40,
-                "status": 40,
+                "status": 39,
                 "is_active": true
             },
             "geometry": {
@@ -12990,7 +12990,7 @@
                 "address": "209連江縣南竿鄉介壽村353之5號",
                 "phone": "0836-23880",
                 "capacity": 70,
-                "status": 42,
+                "status": 41,
                 "is_active": true
             },
             "geometry": {
@@ -13090,7 +13090,7 @@
                 "address": "302新竹縣竹北市中興里嘉豐六路一段25號",
                 "phone": "03-6670055",
                 "capacity": 26,
-                "status": 19,
+                "status": 18,
                 "is_active": true
             },
             "geometry": {
@@ -13410,7 +13410,7 @@
                 "address": "330桃園市桃園區中德里桃德路2號4號1-2樓",
                 "phone": "03-2181078",
                 "capacity": 48,
-                "status": 24,
+                "status": 25,
                 "is_active": true
             },
             "geometry": {
@@ -13430,7 +13430,7 @@
                 "address": "111臺北市士林區天玉里士東路244號",
                 "phone": "(02)2871-8691",
                 "capacity": 27,
-                "status": 25,
+                "status": 26,
                 "is_active": true
             },
             "geometry": {
@@ -13650,7 +13650,7 @@
                 "address": "320桃園市中壢區復興里復華街212號3樓及自強六路53號3樓",
                 "phone": "03-4526767",
                 "capacity": 65,
-                "status": 51,
+                "status": 50,
                 "is_active": true
             },
             "geometry": {
@@ -14490,7 +14490,7 @@
                 "address": "428臺中市大雅區上雅里雅環路2段330號1、2、3樓",
                 "phone": "04-25692699",
                 "capacity": 55,
-                "status": 40,
+                "status": 39,
                 "is_active": true
             },
             "geometry": {
@@ -14530,7 +14530,7 @@
                 "address": "112臺北市北投區大同里中央北路1段73號2樓",
                 "phone": "25216196轉58",
                 "capacity": 12,
-                "status": 11,
+                "status": 10,
                 "is_active": true
             },
             "geometry": {
@@ -14610,7 +14610,7 @@
                 "address": "104臺北市中山區下埤里龍江路397巷10號",
                 "phone": "(02)2505-1725",
                 "capacity": 18,
-                "status": 16,
+                "status": 17,
                 "is_active": true
             },
             "geometry": {
@@ -14650,7 +14650,7 @@
                 "address": "326桃園市楊梅區光華里五守街27號1-3樓",
                 "phone": "03-4815565",
                 "capacity": 91,
-                "status": 65,
+                "status": 66,
                 "is_active": true
             },
             "geometry": {
@@ -14910,7 +14910,7 @@
                 "address": "251新北市淡水區福德里自強路80巷8號1樓",
                 "phone": "02-28096987",
                 "capacity": 18,
-                "status": 18,
+                "status": 17,
                 "is_active": true
             },
             "geometry": {
@@ -14990,7 +14990,7 @@
                 "address": "235新北市中和區秀明里景平路240巷1弄10號1樓",
                 "phone": "02-29435748",
                 "capacity": 38,
-                "status": 25,
+                "status": 27,
                 "is_active": true
             },
             "geometry": {
@@ -15410,7 +15410,7 @@
                 "address": "325桃園市龍潭區龍星里中正路242巷1號1-3樓",
                 "phone": "03-4808866",
                 "capacity": 41,
-                "status": 40,
+                "status": 39,
                 "is_active": true
             },
             "geometry": {
@@ -15470,7 +15470,7 @@
                 "address": "338桃園市蘆竹區錦中里南崁路348巷18號3樓",
                 "phone": "03-2123266",
                 "capacity": 55,
-                "status": 54,
+                "status": 55,
                 "is_active": true
             },
             "geometry": {
@@ -15770,7 +15770,7 @@
                 "address": "403臺中市西區土庫里五權西六街168號1-2樓",
                 "phone": "04-23756015",
                 "capacity": 32,
-                "status": 23,
+                "status": 24,
                 "is_active": true
             },
             "geometry": {
@@ -15910,7 +15910,7 @@
                 "address": "244新北市林口區仁愛里公園路118號1,2樓",
                 "phone": "02-26007957",
                 "capacity": 55,
-                "status": 25,
+                "status": 26,
                 "is_active": true
             },
             "geometry": {
@@ -15970,7 +15970,7 @@
                 "address": "111臺北市士林區前港里華齡街180號1樓",
                 "phone": "(02)8861-1580",
                 "capacity": 40,
-                "status": 30,
+                "status": 31,
                 "is_active": true
             },
             "geometry": {
@@ -19190,7 +19190,7 @@
                 "address": "241新北市三重區幸福里重陽路三段89號1樓及2樓",
                 "phone": "89855080",
                 "capacity": 74,
-                "status": 66,
+                "status": 67,
                 "is_active": true
             },
             "geometry": {
@@ -19270,7 +19270,7 @@
                 "address": "335桃園市大溪區南興里永昌路80號2樓",
                 "phone": "03-3809903",
                 "capacity": 50,
-                "status": 49,
+                "status": 50,
                 "is_active": true
             },
             "geometry": {
@@ -19570,7 +19570,7 @@
                 "address": "333桃園市龜山區文青里文學路263號1-2樓",
                 "phone": "03-3187138",
                 "capacity": 58,
-                "status": 36,
+                "status": 37,
                 "is_active": true
             },
             "geometry": {
@@ -19790,7 +19790,7 @@
                 "address": "300新竹市東區龍山里埔頂一路280號、282號、286號及288號",
                 "phone": "(03)5788111",
                 "capacity": 54,
-                "status": 44,
+                "status": 43,
                 "is_active": true
             },
             "geometry": {
@@ -21050,7 +21050,7 @@
                 "address": "300新竹市東區埔頂里慈雲路109號",
                 "phone": "(03)5798007",
                 "capacity": 71,
-                "status": 32,
+                "status": 33,
                 "is_active": true
             },
             "geometry": {
@@ -21230,7 +21230,7 @@
                 "address": "427臺中市潭子區甘蔗里興華一路241巷32號1-3樓",
                 "phone": "(04)25343866",
                 "capacity": 30,
-                "status": 27,
+                "status": 29,
                 "is_active": true
             },
             "geometry": {
@@ -21270,7 +21270,7 @@
                 "address": "302新竹縣竹北市北興里勝利十一路70號1-2樓",
                 "phone": "03-6581850",
                 "capacity": 34,
-                "status": 14,
+                "status": 15,
                 "is_active": true
             },
             "geometry": {
@@ -21290,7 +21290,7 @@
                 "address": "310新竹縣竹東鎮東寧里中豐路一段90號3樓",
                 "phone": "0937602001",
                 "capacity": 12,
-                "status": 11,
+                "status": 12,
                 "is_active": true
             },
             "geometry": {
@@ -22210,7 +22210,7 @@
                 "address": "220新北市板橋區福安里樂群路20.22.26號1樓及夾層",
                 "phone": "02-26990687",
                 "capacity": 65,
-                "status": 21,
+                "status": 23,
                 "is_active": true
             },
             "geometry": {
@@ -22250,7 +22250,7 @@
                 "address": "734臺南市六甲區二甲里光復街76巷2號1-2樓",
                 "phone": "06-6994517",
                 "capacity": 33,
-                "status": 27,
+                "status": 30,
                 "is_active": true
             },
             "geometry": {
@@ -22290,7 +22290,7 @@
                 "address": "711臺南市歸仁區南保里文化街三段167號1-3樓",
                 "phone": "06-2396829",
                 "capacity": 55,
-                "status": 31,
+                "status": 32,
                 "is_active": true
             },
             "geometry": {
@@ -22430,7 +22430,7 @@
                 "address": "717臺南市仁德區仁德里中正路二段817號",
                 "phone": "06-2700290",
                 "capacity": 65,
-                "status": 59,
+                "status": 57,
                 "is_active": true
             },
             "geometry": {
@@ -23030,7 +23030,7 @@
                 "address": "503彰化縣花壇鄉長沙村中正路35號",
                 "phone": "04-7872618",
                 "capacity": 30,
-                "status": 29,
+                "status": 30,
                 "is_active": true
             },
             "geometry": {
@@ -23350,7 +23350,7 @@
                 "address": "338桃園市蘆竹區中興里興仁路330號3樓",
                 "phone": "03-3235687",
                 "capacity": 60,
-                "status": 53,
+                "status": 54,
                 "is_active": true
             },
             "geometry": {
@@ -24310,7 +24310,7 @@
                 "address": "811高雄市楠梓區藍田里大學東路210號1樓",
                 "phone": "07-364-8268",
                 "capacity": 55,
-                "status": 32,
+                "status": 33,
                 "is_active": true
             },
             "geometry": {
@@ -24350,7 +24350,7 @@
                 "address": "820高雄市岡山區後協里通校路100號1-2樓",
                 "phone": "07-6255139",
                 "capacity": 45,
-                "status": 44,
+                "status": 45,
                 "is_active": true
             },
             "geometry": {
@@ -24630,7 +24630,7 @@
                 "address": "709臺南市安南區海南里樂活12街102號1-3樓",
                 "phone": "06-3585660",
                 "capacity": 65,
-                "status": 33,
+                "status": 35,
                 "is_active": true
             },
             "geometry": {
@@ -25090,7 +25090,7 @@
                 "address": "242新北市新莊區立德里新北市新莊區新泰路258號1樓",
                 "phone": "02-29907029",
                 "capacity": 43,
-                "status": 42,
+                "status": 43,
                 "is_active": true
             },
             "geometry": {
@@ -25250,7 +25250,7 @@
                 "address": "500彰化縣彰化市大竹里彰南路二段164巷36號1-2樓",
                 "phone": "04-7381071",
                 "capacity": 63,
-                "status": 47,
+                "status": 46,
                 "is_active": true
             },
             "geometry": {
@@ -25730,7 +25730,7 @@
                 "address": "320桃園市中壢區永福里中園路421號1-3樓",
                 "phone": "03-4333552",
                 "capacity": 80,
-                "status": 68,
+                "status": 69,
                 "is_active": true
             },
             "geometry": {
@@ -26910,7 +26910,7 @@
                 "address": "334桃園市八德區廣隆里廣福路216號2樓",
                 "phone": "03-3630208",
                 "capacity": 40,
-                "status": 38,
+                "status": 39,
                 "is_active": true
             },
             "geometry": {
@@ -27070,7 +27070,7 @@
                 "address": "302新竹縣竹北市中興里光明六路東二段266號1樓(含夾層)及2樓",
                 "phone": "03-6681655",
                 "capacity": 36,
-                "status": 30,
+                "status": 29,
                 "is_active": true
             },
             "geometry": {
@@ -27150,7 +27150,7 @@
                 "address": "310新竹縣竹東鎮二重里光明路126巷3弄10號1樓(含夾層)",
                 "phone": "03-5825566",
                 "capacity": 28,
-                "status": 19,
+                "status": 21,
                 "is_active": true
             },
             "geometry": {
@@ -27450,7 +27450,7 @@
                 "address": "701臺南市東區關聖里裕英街101之1號1-2樓",
                 "phone": "06-3316367",
                 "capacity": 33,
-                "status": 30,
+                "status": 29,
                 "is_active": true
             },
             "geometry": {
@@ -27770,7 +27770,7 @@
                 "address": "320桃園市中壢區新街里七和一街31號1樓",
                 "phone": "03-4527368",
                 "capacity": 45,
-                "status": 42,
+                "status": 40,
                 "is_active": true
             },
             "geometry": {
@@ -27990,7 +27990,7 @@
                 "address": "408臺中市南屯區永定里永春路7-1號1-3樓",
                 "phone": "04-23894645",
                 "capacity": 59,
-                "status": 41,
+                "status": 42,
                 "is_active": true
             },
             "geometry": {
@@ -28950,7 +28950,7 @@
                 "address": "508彰化縣和美鎮山犁里惠來五街45號1樓",
                 "phone": "04-7562798",
                 "capacity": 40,
-                "status": 40,
+                "status": 39,
                 "is_active": true
             },
             "geometry": {
@@ -29170,7 +29170,7 @@
                 "address": "414臺中市烏日區榮泉里榮和路117號、121號2樓",
                 "phone": "04-36091658",
                 "capacity": 164,
-                "status": 124,
+                "status": 127,
                 "is_active": true
             },
             "geometry": {
@@ -29470,7 +29470,7 @@
                 "address": "831高雄市大寮區永芳里進學路150-3號",
                 "phone": "07-7839213",
                 "capacity": 44,
-                "status": 40,
+                "status": 44,
                 "is_active": true
             },
             "geometry": {
@@ -29530,7 +29530,7 @@
                 "address": "824高雄市燕巢區南燕里中興路267號",
                 "phone": "07-6140369",
                 "capacity": 20,
-                "status": 17,
+                "status": 18,
                 "is_active": true
             },
             "geometry": {
@@ -29670,7 +29670,7 @@
                 "address": "704臺南市北區華德里海安路三段818號1-2樓",
                 "phone": "06-2516611",
                 "capacity": 35,
-                "status": 33,
+                "status": 34,
                 "is_active": true
             },
             "geometry": {
@@ -29970,7 +29970,7 @@
                 "address": "300新竹市東區龍山里埔頂路522號1-2樓",
                 "phone": "(03)6687220",
                 "capacity": 19,
-                "status": 13,
+                "status": 15,
                 "is_active": true
             },
             "geometry": {
@@ -30690,7 +30690,7 @@
                 "address": "701臺南市東區龍山里崇學路203巷9號1-2樓",
                 "phone": "06-2891588",
                 "capacity": 67,
-                "status": 51,
+                "status": 50,
                 "is_active": true
             },
             "geometry": {
@@ -30970,7 +30970,7 @@
                 "address": "412臺中市大里區東湖里東南路182號",
                 "phone": "04-24967329",
                 "capacity": 51,
-                "status": 37,
+                "status": 39,
                 "is_active": true
             },
             "geometry": {
@@ -31590,7 +31590,7 @@
                 "address": "600嘉義市西區竹圍里中興路188、190號1、2樓",
                 "phone": "05-2911842",
                 "capacity": 65,
-                "status": 51,
+                "status": 55,
                 "is_active": true
             },
             "geometry": {
@@ -31670,7 +31670,7 @@
                 "address": "880澎湖縣馬公市光華里123號(少年教養大樓1樓)",
                 "phone": "",
                 "capacity": 27,
-                "status": 25,
+                "status": 26,
                 "is_active": true
             },
             "geometry": {
@@ -32350,7 +32350,7 @@
                 "address": "302新竹縣竹北市竹北里環北路一段123號",
                 "phone": "03-5516279",
                 "capacity": 45,
-                "status": 40,
+                "status": 42,
                 "is_active": true
             },
             "geometry": {
@@ -32410,7 +32410,7 @@
                 "address": "435臺中市梧棲區文化里民生街2之57號1-3樓",
                 "phone": "04-26580359",
                 "capacity": 65,
-                "status": 32,
+                "status": 31,
                 "is_active": true
             },
             "geometry": {
@@ -32590,7 +32590,7 @@
                 "address": "350苗栗縣竹南鎮天文里龍昇街39號1-2樓",
                 "phone": "037-469670",
                 "capacity": 64,
-                "status": 53,
+                "status": 54,
                 "is_active": true
             },
             "geometry": {
@@ -33250,7 +33250,7 @@
                 "address": "406臺中市北屯區平德里梅川東路4段56號1-2樓",
                 "phone": "22376267",
                 "capacity": 25,
-                "status": 22,
+                "status": 23,
                 "is_active": true
             },
             "geometry": {
@@ -33390,7 +33390,7 @@
                 "address": "334桃園市八德區瑞德里豐德路382號1樓",
                 "phone": "033686548",
                 "capacity": 19,
-                "status": 18,
+                "status": 19,
                 "is_active": true
             },
             "geometry": {
@@ -33410,7 +33410,7 @@
                 "address": "330桃園市桃園區中埔里崇法街58號3樓",
                 "phone": "03-2150588",
                 "capacity": 50,
-                "status": 49,
+                "status": 50,
                 "is_active": true
             },
             "geometry": {
@@ -33470,7 +33470,7 @@
                 "address": "330桃園市桃園區中正里守法路19-5號1-2樓",
                 "phone": "03-3318030",
                 "capacity": 50,
-                "status": 17,
+                "status": 19,
                 "is_active": true
             },
             "geometry": {
@@ -33690,7 +33690,7 @@
                 "address": "235新北市中和區安樂里宜安路112號3樓之1、3樓之2、112號等公共設施(三層)",
                 "phone": "32338909",
                 "capacity": 43,
-                "status": 24,
+                "status": 25,
                 "is_active": true
             },
             "geometry": {
@@ -34670,7 +34670,7 @@
                 "address": "330桃園市桃園區成功里園一街33號1樓",
                 "phone": "03-3387928",
                 "capacity": 47,
-                "status": 15,
+                "status": 16,
                 "is_active": true
             },
             "geometry": {
@@ -34870,7 +34870,7 @@
                 "address": "110臺北市信義區廣居里忠孝東路五段372巷27弄67-2號",
                 "phone": "(02)8786-7616",
                 "capacity": 19,
-                "status": 17,
+                "status": 18,
                 "is_active": true
             },
             "geometry": {
@@ -35330,7 +35330,7 @@
                 "address": "708臺南市安平區怡平里慶平路372號",
                 "phone": "06-2993131",
                 "capacity": 39,
-                "status": 11,
+                "status": 12,
                 "is_active": true
             },
             "geometry": {
@@ -35490,7 +35490,7 @@
                 "address": "811高雄市楠梓區藍田里高雄大學路383、385號1-2樓",
                 "phone": "07-3626161",
                 "capacity": 35,
-                "status": 26,
+                "status": 27,
                 "is_active": true
             },
             "geometry": {
@@ -35530,7 +35530,7 @@
                 "address": "894金門縣烈嶼鄉西口村西方6-6號",
                 "phone": "082363053",
                 "capacity": 20,
-                "status": 12,
+                "status": 13,
                 "is_active": true
             },
             "geometry": {
@@ -35970,7 +35970,7 @@
                 "address": "525彰化縣竹塘鄉竹塘村竹林路一段306號",
                 "phone": "04-8970299",
                 "capacity": 20,
-                "status": 19,
+                "status": 18,
                 "is_active": true
             },
             "geometry": {
@@ -36050,7 +36050,7 @@
                 "address": "320桃園市中壢區後寮里後興路一段90巷38-1號1-2樓",
                 "phone": "03-4378376",
                 "capacity": 75,
-                "status": 38,
+                "status": 39,
                 "is_active": true
             },
             "geometry": {
@@ -36490,7 +36490,7 @@
                 "address": "325桃園市龍潭區三坑里永昌路51巷85號2樓",
                 "phone": "03-4711800",
                 "capacity": 12,
-                "status": 12,
+                "status": 11,
                 "is_active": true
             },
             "geometry": {
@@ -36770,7 +36770,7 @@
                 "address": "500彰化縣彰化市南瑤里中正路2段851號",
                 "phone": "04-7516671",
                 "capacity": 53,
-                "status": 53,
+                "status": 52,
                 "is_active": true
             },
             "geometry": {
@@ -36870,7 +36870,7 @@
                 "address": "880澎湖縣馬公市案山里大賢街160號",
                 "phone": "06-9210648",
                 "capacity": 30,
-                "status": 29,
+                "status": 30,
                 "is_active": true
             },
             "geometry": {
@@ -36990,7 +36990,7 @@
                 "address": "408臺中市南屯區大興里五權五街356號1-2樓",
                 "phone": "04-24732336",
                 "capacity": 65,
-                "status": 31,
+                "status": 32,
                 "is_active": true
             },
             "geometry": {
@@ -37310,7 +37310,7 @@
                 "address": "334桃園市八德區福德里廣興二路87號1樓",
                 "phone": "03-3688862",
                 "capacity": 31,
-                "status": 30,
+                "status": 28,
                 "is_active": true
             },
             "geometry": {
@@ -37350,7 +37350,7 @@
                 "address": "830高雄市鳳山區海洋里南京路226巷1號1-2樓",
                 "phone": "07-7665489",
                 "capacity": 52,
-                "status": 40,
+                "status": 41,
                 "is_active": true
             },
             "geometry": {
@@ -37690,7 +37690,7 @@
                 "address": "351苗栗縣頭份市頭份里中山路284號1-3樓",
                 "phone": "037-590160",
                 "capacity": 40,
-                "status": 16,
+                "status": 17,
                 "is_active": true
             },
             "geometry": {
@@ -37870,7 +37870,7 @@
                 "address": "905屏東縣里港鄉塔樓村塔樓路13-6號2樓",
                 "phone": "08-7755721",
                 "capacity": 36,
-                "status": 35,
+                "status": 36,
                 "is_active": true
             },
             "geometry": {
@@ -38130,7 +38130,7 @@
                 "address": "408臺中市南屯區溝墘里大墩十四街292號1-2樓",
                 "phone": "04-23105010",
                 "capacity": 27,
-                "status": 24,
+                "status": 25,
                 "is_active": true
             },
             "geometry": {
@@ -38170,7 +38170,7 @@
                 "address": "334桃園市八德區興中里建德路102號1樓",
                 "phone": "033681415",
                 "capacity": 28,
-                "status": 23,
+                "status": 24,
                 "is_active": true
             },
             "geometry": {
@@ -38310,7 +38310,7 @@
                 "address": "235新北市中和區壽德里民德路394號1樓",
                 "phone": "29506668",
                 "capacity": 30,
-                "status": 24,
+                "status": 25,
                 "is_active": true
             },
             "geometry": {
@@ -38410,7 +38410,7 @@
                 "address": "822高雄市阿蓮區阿蓮里和平路167號1至2樓",
                 "phone": "07-6312395",
                 "capacity": 71,
-                "status": 45,
+                "status": 46,
                 "is_active": true
             },
             "geometry": {
@@ -38570,7 +38570,7 @@
                 "address": "330桃園市桃園區中路里延壽街121之7號1-3樓",
                 "phone": "03-3693708",
                 "capacity": 35,
-                "status": 15,
+                "status": 16,
                 "is_active": true
             },
             "geometry": {
@@ -38610,7 +38610,7 @@
                 "address": "406臺中市北屯區廍子里環太東路468號1樓及夾層",
                 "phone": "04-23936097",
                 "capacity": 30,
-                "status": 27,
+                "status": 29,
                 "is_active": true
             },
             "geometry": {
@@ -38790,7 +38790,7 @@
                 "address": "266宜蘭縣三星鄉萬富村上將路五段186號1樓",
                 "phone": "03-9891178",
                 "capacity": 28,
-                "status": 22,
+                "status": 23,
                 "is_active": true
             },
             "geometry": {
@@ -39550,7 +39550,7 @@
                 "address": "325桃園市龍潭區龍星里東龍路112號2樓",
                 "phone": "03-2522552",
                 "capacity": 92,
-                "status": 48,
+                "status": 50,
                 "is_active": true
             },
             "geometry": {
@@ -39850,7 +39850,7 @@
                 "address": "244新北市林口區仁愛里文化二路一段384號1、2樓",
                 "phone": "77302102",
                 "capacity": 50,
-                "status": 13,
+                "status": 12,
                 "is_active": true
             },
             "geometry": {
@@ -39970,7 +39970,7 @@
                 "address": "330桃園市桃園區中成里正光路330號1-2樓",
                 "phone": "03-3389538",
                 "capacity": 35,
-                "status": 27,
+                "status": 23,
                 "is_active": true
             },
             "geometry": {
@@ -40050,7 +40050,7 @@
                 "address": "320桃園市中壢區普忠里新中北路502號",
                 "phone": "03-4629375",
                 "capacity": 44,
-                "status": 26,
+                "status": 25,
                 "is_active": true
             },
             "geometry": {
@@ -40270,7 +40270,7 @@
                 "address": "500彰化縣彰化市茄南里建國北路181號1-3樓",
                 "phone": "04-7355082",
                 "capacity": 40,
-                "status": 25,
+                "status": 28,
                 "is_active": true
             },
             "geometry": {
@@ -40330,7 +40330,7 @@
                 "address": "330桃園市桃園區文中里力行路686號1樓",
                 "phone": "03-3708085",
                 "capacity": 44,
-                "status": 34,
+                "status": 38,
                 "is_active": true
             },
             "geometry": {
@@ -40650,7 +40650,7 @@
                 "address": "973花蓮縣吉安鄉宜昌村荳蘭四街16號1樓",
                 "phone": "03-8520532",
                 "capacity": 24,
-                "status": 23,
+                "status": 24,
                 "is_active": true
             },
             "geometry": {
@@ -40990,7 +40990,7 @@
                 "address": "420臺中市豐原區南陽里永康路211巷66號",
                 "phone": "25270668",
                 "capacity": 33,
-                "status": 14,
+                "status": 18,
                 "is_active": true
             },
             "geometry": {
@@ -41070,7 +41070,7 @@
                 "address": "822高雄市阿蓮區崗山里埤尾路275號2樓",
                 "phone": "07-6111550",
                 "capacity": 16,
-                "status": 4,
+                "status": 5,
                 "is_active": true
             },
             "geometry": {
@@ -41390,7 +41390,7 @@
                 "address": "407臺中市西屯區福雅里福雅路128巷9號",
                 "phone": "04-24616698",
                 "capacity": 56,
-                "status": 22,
+                "status": 28,
                 "is_active": true
             },
             "geometry": {
@@ -41470,7 +41470,7 @@
                 "address": "811高雄市楠梓區藍田里大學十九街162號",
                 "phone": "07-3646161",
                 "capacity": 30,
-                "status": 13,
+                "status": 14,
                 "is_active": true
             },
             "geometry": {
@@ -41670,7 +41670,7 @@
                 "address": "600嘉義市西區港坪里永樂一街30號",
                 "phone": "05-2366262",
                 "capacity": 60,
-                "status": 2,
+                "status": 11,
                 "is_active": true
             },
             "geometry": {
@@ -41710,7 +41710,7 @@
                 "address": "811高雄市楠梓區藍田里大學十一街500號",
                 "phone": "07-3650069",
                 "capacity": 60,
-                "status": 49,
+                "status": 48,
                 "is_active": true
             },
             "geometry": {
@@ -41730,7 +41730,7 @@
                 "address": "928屏東縣東港鎮東光里新學路73號1-2樓",
                 "phone": "08-8330305",
                 "capacity": 40,
-                "status": 21,
+                "status": 24,
                 "is_active": true
             },
             "geometry": {
@@ -41830,7 +41830,7 @@
                 "address": "821高雄市路竹區鴨寮里復興路327巷99號",
                 "phone": "07-6968002",
                 "capacity": 28,
-                "status": 0,
+                "status": 8,
                 "is_active": true
             },
             "geometry": {
@@ -41870,7 +41870,7 @@
                 "address": "244新北市林口區湖南里民權路202號1樓",
                 "phone": "26008200",
                 "capacity": 31,
-                "status": 6,
+                "status": 8,
                 "is_active": true
             },
             "geometry": {
@@ -41970,7 +41970,7 @@
                 "address": "439臺中市大安區松雅里松六街5號3樓",
                 "phone": "04-26625111",
                 "capacity": 16,
-                "status": 10,
+                "status": 13,
                 "is_active": true
             },
             "geometry": {
@@ -42010,7 +42010,7 @@
                 "address": "806高雄市前鎮區瑞祥里班超路20號",
                 "phone": "0958082627",
                 "capacity": 16,
-                "status": 11,
+                "status": 12,
                 "is_active": true
             },
             "geometry": {
@@ -42050,7 +42050,7 @@
                 "address": "820高雄市岡山區碧紅里岡燕路2巷88號",
                 "phone": "07-6213241",
                 "capacity": 32,
-                "status": 18,
+                "status": 19,
                 "is_active": true
             },
             "geometry": {
@@ -42090,7 +42090,7 @@
                 "address": "435臺中市梧棲區中正里居仁街６３巷２６號1-3樓",
                 "phone": "04-26565510",
                 "capacity": 70,
-                "status": 0,
+                "status": 14,
                 "is_active": true
             },
             "geometry": {
@@ -42158,6 +42158,26 @@
                 "coordinates": [
                     120.2249966669554,
                     22.979824925178256
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": "CW11512002",
+                "name": "新竹市私立米穀熊托嬰中心",
+                "city": "新竹市",
+                "address": "300新竹市東區關東里光復路一段268巷16號1樓",
+                "phone": "(03) 6661891",
+                "capacity": 22,
+                "status": 0,
+                "is_active": true
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    121.020699,
+                    24.782669
                 ]
             }
         }
